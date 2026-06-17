@@ -1,0 +1,6 @@
+{
+  "name": "Catatan Harian-Ku",
+  "description": "Aplikasi catatan harian, jurnal, dan perasaan untuk produktivitas dan kesehatan mental.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
